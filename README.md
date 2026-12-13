@@ -60,6 +60,7 @@ Created a separate directory to store the acquired forensic image.
 ```cmd
 mkdir C:\Forensics_Output\Disk_Image
 ```
+<img width="1022" height="757" alt="Screenshot (927)" src="https://github.com/user-attachments/assets/f4a80690-4a8c-4428-afb5-34e833a4f35c" />
 
 **Explanation:** Maintaining a separate destination directory helps organize acquired evidence and prevents confusion between original source data and generated forensic image files.
 
@@ -67,10 +68,22 @@ mkdir C:\Forensics_Output\Disk_Image
 
 1. Launched FTK Imager with administrator privileges.
 2. Navigated to **File → Create Disk Image**.
+
+<img width="1017" height="686" alt="Screenshot (918)" src="https://github.com/user-attachments/assets/d75f8b1f-aded-468b-8ff2-1348d0636249" />
+
 3. Selected **Contents of a Folder** (Custom Content Image, depending on the tool version) as the acquisition source.
-4. Clicked **Add** and browsed to `C:\Sample_Evidence`.
+
+<img width="1022" height="691" alt="Screenshot (926)" src="https://github.com/user-attachments/assets/c6e3cf95-af86-435f-8f88-0be68e72ec40" />
+
+4. Clicked **Add** and browsed to `C:\Users\shila\Destop\Sample_Evidence`.
+
+<img width="1021" height="717" alt="Screenshot (928)" src="https://github.com/user-attachments/assets/519bacd4-aca6-469c-b7db-8f98d94a2298" />
+
 5. Selected the source folder and confirmed the selection.
 6. Added an image destination.
+
+<img width="1023" height="702" alt="Screenshot (921)" src="https://github.com/user-attachments/assets/98bd1f15-3330-4877-b083-24bd3657ca09" />
+
 7. Selected **E01 (Expert Witness Format)** as the output image format.
 8. Specified the destination path:
 
@@ -78,6 +91,8 @@ mkdir C:\Forensics_Output\Disk_Image
 
 9. Configured the available case information and acquisition settings.
 10. Started the acquisition process and waited for completion.
+
+<img width="1021" height="703" alt="Screenshot (923)" src="https://github.com/user-attachments/assets/178dc8c9-4f48-4381-99b5-84d5116499f1" />
 
 **Explanation:** Custom content imaging allows investigators to acquire selected files and directory structures into a forensic image container. This is useful when the investigation requires specific files rather than an entire storage device.
 
@@ -87,6 +102,8 @@ mkdir C:\Forensics_Output\Disk_Image
 2. Examined the generated image information and hash values.
 3. Checked the verification status reported by the tool.
 4. Confirmed that the acquired image passed the available integrity verification.
+
+<img width="1022" height="677" alt="Screenshot (922)" src="https://github.com/user-attachments/assets/a4dcaf0e-2100-41d6-a7e7-057d9fc3bec9" />
 
 **Explanation:** Hash values help establish whether acquired data remains unchanged between acquisition and subsequent verification. Recording these values supports evidence integrity documentation.
 
@@ -103,6 +120,8 @@ mkdir C:\Forensics_Output\Disk_Image
 ```text
 C:\Forensics_Output\Disk_Image\
 ```
+
+<img width="1016" height="707" alt="Screenshot (924)" src="https://github.com/user-attachments/assets/634e1022-c33c-43ca-8893-d6a164194ca5" />
 
 ### Result
 
